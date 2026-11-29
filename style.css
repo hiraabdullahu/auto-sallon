@@ -36,3 +36,92 @@
 .nav-list ul li:hover {
   color: #a4a474;
 }
+
+
+/* ---------- CONTACT ---------- */
+.contact-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 55px;
+  flex-wrap: wrap;
+  padding: 30px 20px 80px;
+}
+
+/* map card */
+.map-card {
+  background-color: #6b352a;
+  border-radius: 12px;
+  padding: 35px;
+  width: 620px;
+  max-width: 100%;
+}
+.map-card h2 {
+  color: #fff1a6;
+  text-align: center;
+  font-size: 34px;
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+.map-card iframe {
+  width: 100%;
+  height: 480px;
+  border: 0;
+  border-radius: 8px;
+}
+
+/* form card */
+form {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  width: 620px;
+  max-width: 100%;
+}
+form h2 {
+  color: #6b352a;
+  font-size: 34px;
+  font-weight: 400;
+  margin-bottom: 25px;
+}
+form label {
+  display: block;
+  font-size: 20px;
+  font-weight: 300;
+}
+form input,
+form textarea {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  margin: 10px 0 22px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
+  font-size: 17px;
+}
+form textarea {
+  height: 200px;
+  resize: vertical;
+}
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #6b352a;
+}
+form button {
+  width: 100%;
+  padding: 20px;
+  background-color: #6b352a;
+  color: #fff1a6;
+  border: none;
+  border-radius: 6px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  cursor: pointer;
+}
+form button:hover {
+  background-color: #a4a474;
+  color: #fff;
+}
