@@ -107,9 +107,15 @@ form button:hover {
 }
 
 .about {
-  max-width: 600px;
+  width: 600px;
+  max-width: 100%;
+  padding: 40px;
+  background-color: #6b352a;
+  color: #fff;
+  border-radius: 12px;
   line-height: 1.6;
 }
-.about h2 { color: #6b352a; }
-.about p { margin-bottom: 25px; }
+.about h2 { color: #fff1a6; }
+.about p { margin-bottom: 30px; }
 .about ul { margin-left: 20px; }
+.about li { margin-bottom: 8px; }
