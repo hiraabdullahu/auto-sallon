@@ -36,71 +36,53 @@
   color: #a4a474;
 }
 
-/* ---------- CONTACT ---------- */
-.contact-wrapper {
+main {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: flex-start;
-  gap: 55px;
-  flex-wrap: wrap;
-  padding: 30px 20px 80px;
+  gap: 40px;
+  padding: 30px 20px;
 }
-
-/* map card */
-.map-card {
-  background-color: #6b352a;
-  border-radius: 12px;
-  padding: 35px;
-  width: 620px;
+.map-card,
+form {
+  width: 450px;
   max-width: 100%;
+  padding: 25px;
+  border-radius: 12px;
+}
+.map-card { background-color: #6b352a; }
+h2 {
+  font-size: 26px;
+  font-weight: 400;
+  margin-bottom: 15px;
 }
 .map-card h2 {
   color: #fff1a6;
   text-align: center;
-  font-size: 34px;
-  font-weight: 400;
-  margin-bottom: 30px;
 }
 .map-card iframe {
   width: 100%;
-  height: 480px;
+  height: 400px;
   border: 0;
   border-radius: 8px;
 }
 
-/* form card */
-form {
-  background-color: #fff;
-  padding: 40px;
-  border-radius: 12px;
-  width: 620px;
-  max-width: 100%;
-}
-form h2 {
-  color: #6b352a;
-  font-size: 34px;
-  font-weight: 400;
-  margin-bottom: 25px;
-}
-form label {
-  display: block;
-  font-size: 20px;
-  font-weight: 300;
-}
+form { border: 1px solid #ccc; }
+form h2 { color: #6b352a; }
+form label { display: block; }
 form input,
 form textarea {
   display: block;
   width: 100%;
-  padding: 16px;
-  margin: 10px 0 22px;
+  padding: 10px;
+  margin: 6px 0 12px;
   border: 1px solid #ccc;
   border-radius: 6px;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 300;
-  font-size: 17px;
+  font-family: inherit;
 }
 form textarea {
-  height: 200px;
+  height: 90px;
   resize: vertical;
 }
 form input:focus,
@@ -110,13 +92,13 @@ form textarea:focus {
 }
 form button {
   width: 100%;
-  padding: 20px;
+  padding: 12px;
   background-color: #6b352a;
   color: #fff1a6;
   border: none;
   border-radius: 6px;
-  font-family: "Montserrat", sans-serif;
-  font-size: 20px;
+  font-family: inherit;
+  font-size: 17px;
   cursor: pointer;
 }
 form button:hover {
@@ -124,76 +106,10 @@ form button:hover {
   color: #fff;
 }
 
-/* ---------- INVENTORY ---------- */
-.inventory {
-  padding: 40px 50px 80px;
-  font-family: "Montserrat", sans-serif;
+.about {
+  max-width: 600px;
+  line-height: 1.6;
 }
-.inventory-title {
-  color: #6b352a;
-  text-align: center;
-  font-size: 34px;
-  font-weight: 400;
-  margin-bottom: 40px;
-}
-
-/* the cards sit next to each other and wrap to a new line */
-.car-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 30px;
-}
-
-/* one car card */
-.car-card {
-  width: 300px;
-  background-color: #fff;
-  border: 1px solid #ddd;
-  border-radius: 12px;
-  overflow: hidden;
-}
-.car-card:hover {
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-}
-
-.car-image {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  display: block;
-}
-
-.car-info {
-  padding: 20px;
-}
-.car-info h3 {
-  color: #6b352a;
-  font-size: 22px;
-  font-weight: 400;
-  margin-bottom: 12px;
-}
-.car-info p {
-  font-weight: 300;
-  margin-bottom: 6px;
-}
-.car-info .price {
-  color: #6b352a;
-  font-size: 20px;
-  font-weight: 400;
-  margin: 12px 0 18px;
-}
-
-.car-button {
-  display: block;
-  text-align: center;
-  text-decoration: none;
-  padding: 12px;
-  background-color: #6b352a;
-  color: #fff1a6;
-  border-radius: 6px;
-}
-.car-button:hover {
-  background-color: #a4a474;
-  color: #fff;
-}
+.about h2 { color: #6b352a; }
+.about p { margin-bottom: 25px; }
+.about ul { margin-left: 20px; }
